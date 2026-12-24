@@ -12,8 +12,8 @@ Derleyici ve kütüphane: Code Composer Studio 12.8.1, TivaWare 2.2.0.295
 | 2 | Butonla LED süresi ayarlama | [main.c](Odev2-LCD-ve-Buton/2-Buton-LED/main.c) |
 | 2 (bonus) | LED süresini LCD'de gösterme | [main.c](Odev2-LCD-ve-Buton/3-Bonus/main.c) |
 | 3 | Timer kesmesi ile saat | [main.c](Odev3-Timer-Saat/main.c) |
-| 4 | UART ile saat ve veri alma | [main.c](Odev4-UART-Saat-Veri/main.c) |
-| 5 | ADC değerini LCD'ye ve UART'a gönderme | [main.c](Odev5-ADC-UART/main.c) |
+| 4 | UART ile saat ve veri alma | [main.c](Odev4-UART-Saat-Veri/main.c), [SharpDevelop](Odev4-UART-Saat-Veri/SharpDevelop) |
+| 5 | ADC değerini LCD'ye ve UART'a gönderme | [main.c](Odev5-ADC-UART/main.c), [SharpDevelop](Odev5-ADC-UART/SharpDevelop) |
 
 ## Bağlantılar
 
@@ -68,11 +68,15 @@ SysTick zamanlayıcısı her saniye kesme üretir ve saat bir saniye ilerler. Sa
 
 Bilgisayardan `#HH:MM:SS` gelirse saat ayarlanır ve birinci satırda çalışmaya başlar. Başka bir metin gelirse ikinci satıra yazılır.
 
+Bilgisayar tarafında SharpDevelop (C#) programı kullanıldı: [MainForm.cs](Odev4-UART-Saat-Veri/SharpDevelop/MainForm.cs).
+
 ![UART ile saat ve metin](Odev4-UART-Saat-Veri/uart-saat-metin.jpg)
 
 ## Ödev 5: ADC değerini LCD'ye ve UART'a gönderme
 
 İşlemcinin içindeki sıcaklık sensörü ADC0 ile okunur. Ham ADC değeri (0–4095) LCD'nin ikinci satırına yazılır ve UART ile bilgisayara gönderilir. Saat ve metin alma Ödev 4'teki gibi çalışır.
+
+Bilgisayardaki SharpDevelop (C#) programı saati ve metni gönderir, gelen saati, metni ve ADC değerini gösterir: [MainForm.cs](Odev5-ADC-UART/SharpDevelop/MainForm.cs).
 
 | Bilgisayara giden mesaj | Anlamı |
 |---|---|
