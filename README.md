@@ -34,9 +34,13 @@ UART0: PA0 (RX), PA1 (TX), 9600 baud, 8N1.
 
 Kart üzerindeki RGB LED, yazılımsal PWM ile renkler arasında yumuşak geçiş yapar.
 
-| Kırmızı | Sarı | Camgöbeği | Mavi | Mor |
-|---|---|---|---|---|
-| ![Kırmızı](Odev1-RGB-LED/1-kirmizi.jpg) | ![Sarı](Odev1-RGB-LED/2-sari.jpg) | ![Camgöbeği](Odev1-RGB-LED/3-camgobegi.jpg) | ![Mavi](Odev1-RGB-LED/4-mavi.jpg) | ![Mor](Odev1-RGB-LED/5-mor.jpg) |
+| Kırmızı | Sarı |
+|---|---|
+| ![Kırmızı](Odev1-RGB-LED/1-kirmizi.jpg) | ![Sarı](Odev1-RGB-LED/2-sari.jpg) |
+| **Camgöbeği** | **Mavi** |
+| ![Camgöbeği](Odev1-RGB-LED/3-camgobegi.jpg) | ![Mavi](Odev1-RGB-LED/4-mavi.jpg) |
+| **Mor** | |
+| ![Mor](Odev1-RGB-LED/5-mor.jpg) | |
 
 ## Ödev 2: LCD ve butonla LED süresi
 
